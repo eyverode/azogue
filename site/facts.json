@@ -1,0 +1,8 @@
+{
+  "version": "2.1.0",
+  "size": { "en": "4.7 MB", "es": "4,7 MB" },
+  "measured": {
+    "en": "It found 40,000 files in 2.5 seconds and searches all their names in 4 milliseconds. Medians of 7 and 15 runs on a laptop with a 1 GHz Core i5. Thumbnails come afterwards, as you scroll.",
+    "es": "Encontró 40.000 archivos en 2,5 segundos y busca en todos sus nombres en 4 milisegundos. Medianas de 7 y 15 pasadas en un portátil con un Core i5 de 1 GHz. Las miniaturas llegan después, al desplazarte."
+  }
+}

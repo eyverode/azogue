@@ -1,0 +1,686 @@
+{
+ "name": "Azogue",
+ "repo": "azogue",
+ "kind": "desktop",
+ "platform": "Windows",
+ "hero_note": {
+  "en": "Free · open source · works offline",
+  "es": "Gratis · código abierto · funciona sin conexión"
+ },
+ "accent": {
+  "light": "#a84300",
+  "dark": "#ff7a1a"
+ },
+ "icon": "assets/icon.png",
+ "og_font": "comun/fuentes/Geologica.ttf",
+ "category": "MultimediaApplication",
+ "tagline": {
+  "en": "Gathered and ready.",
+  "es": "Todo se junta y sale listo."
+ },
+ "subtitle": {
+  "en": "Azogue is a free Windows gallery for your images, videos and design files. Add folders, pick the ones you want and convert them right there. Everything stays on your PC and your files are never moved.",
+  "es": "Azogue es una galería gratuita para Windows para tus imágenes, vídeos y archivos de diseño. Añade carpetas, elige las que quieras y conviértelas ahí mismo. Todo se queda en tu equipo y tus archivos no se mueven."
+ },
+ "description": {
+  "en": "Azogue is a free, open source Windows gallery for local images, videos and design files: thumbnail grid, filters, search, favorites and tags. Offline, no account.",
+  "es": "Azogue es una galería gratuita y de código abierto para Windows con tus imágenes, vídeos y archivos de diseño locales: cuadrícula de miniaturas, filtros, búsqueda, favoritos y etiquetas. Sin conexión y sin cuenta."
+ },
+ "screens": {
+  "cuadricula": {
+   "light": {
+    "en": "capturas/cuadricula-claro-en.png",
+    "es": "capturas/cuadricula-claro-es.png"
+   },
+   "dark": {
+    "en": "capturas/cuadricula-oscuro-en.png",
+    "es": "capturas/cuadricula-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Azogue thumbnail grid with a sidebar of types, tags and folders (sample photos)",
+    "es": "Cuadrícula de miniaturas de Azogue con barra lateral de tipos, etiquetas y carpetas (fotos de ejemplo)"
+   }
+  },
+  "filtro": {
+   "light": {
+    "en": "capturas/filtro-claro-en.png",
+    "es": "capturas/filtro-claro-es.png"
+   },
+   "dark": {
+    "en": "capturas/filtro-oscuro-en.png",
+    "es": "capturas/filtro-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Azogue filtered to images matching a search, with a Clear filters button",
+    "es": "Azogue filtrada a imágenes que coinciden con una búsqueda, con botón Quitar filtros"
+   }
+  },
+  "detalle": {
+   "light": {
+    "en": "capturas/detalle-claro-en.png",
+    "es": "capturas/detalle-claro-es.png"
+   },
+   "dark": {
+    "en": "capturas/detalle-oscuro-en.png",
+    "es": "capturas/detalle-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Azogue large view of one image with favorite, tag and open buttons",
+    "es": "Vista grande de una imagen en Azogue con botones de favorito, etiqueta y abrir"
+   }
+  },
+  "vacio": {
+   "light": {
+    "en": "capturas/vacio-claro-en.png",
+    "es": "capturas/vacio-claro-es.png"
+   },
+   "dark": {
+    "en": "capturas/vacio-oscuro-en.png",
+    "es": "capturas/vacio-oscuro-es.png"
+   },
+   "alt": {
+    "en": "Azogue start screen: add a folder with images or videos",
+    "es": "Pantalla inicial de Azogue: añade una carpeta con imágenes o vídeos"
+   }
+  }
+ },
+ "hero_screen": "cuadricula",
+ "stats": [
+  {
+   "value": {
+    "en": "Offline",
+    "es": "Sin conexión"
+   },
+   "label": {
+    "en": "Your files stay where they are",
+    "es": "Tus archivos se quedan donde están"
+   }
+  },
+  {
+   "value": {
+    "en": "On-screen only",
+    "es": "Solo lo visible"
+   },
+   "label": {
+    "en": "Thumbnails made as you scroll, then cached",
+    "es": "Miniaturas al hacer scroll, luego en caché"
+   }
+  },
+  {
+   "value": {
+    "en": "Tags + favorites",
+    "es": "Etiquetas + favoritos"
+   },
+   "label": {
+    "en": "Organize without touching files",
+    "es": "Organiza sin tocar los archivos"
+   }
+  },
+  {
+   "value": {
+    "en": "Free · MIT",
+    "es": "Gratis · MIT"
+   },
+   "label": {
+    "en": "Open source on GitHub",
+    "es": "Código abierto en GitHub"
+   }
+  }
+ ],
+ "features_title": {
+  "en": "A gallery that stays out of your way.",
+  "es": "Una galería que no estorba."
+ },
+ "features": [
+  {
+   "icon": "folder",
+   "title": {
+    "en": "Add folders",
+    "es": "Añade carpetas"
+   },
+   "text": {
+    "en": "Use the button or drop a folder on the window. Subfolders are included, and removing a folder only removes it from the library.",
+    "es": "Con el botón o soltando una carpeta en la ventana. Se incluyen las subcarpetas y quitar una carpeta solo la quita de la biblioteca."
+   }
+  },
+  {
+   "icon": "zap",
+   "title": {
+    "en": "Fast with big libraries",
+    "es": "Rápida con bibliotecas grandes"
+   },
+   "text": {
+    "en": "Thumbnails are built on background threads, only for what is on screen, and cached on disk.",
+    "es": "Las miniaturas se crean en segundo plano, solo para lo que se ve, y se guardan en disco."
+   }
+  },
+  {
+   "icon": "layers",
+   "title": {
+    "en": "Filter by type",
+    "es": "Filtra por tipo"
+   },
+   "text": {
+    "en": "Images, videos or other files, plus favorites and tags, with counts on each.",
+    "es": "Imágenes, vídeos u otros archivos, además de favoritos y etiquetas, con su recuento."
+   }
+  },
+  {
+   "icon": "search",
+   "title": {
+    "en": "Search and sort",
+    "es": "Busca y ordena"
+   },
+   "text": {
+    "en": "Search by name, sort by newest, name or size, and resize the thumbnails with a slider.",
+    "es": "Busca por nombre, ordena por más reciente, nombre o tamaño y cambia el tamaño de las miniaturas con un deslizador."
+   }
+  },
+  {
+   "icon": "check",
+   "title": {
+    "en": "Favorites and tags",
+    "es": "Favoritos y etiquetas"
+   },
+   "text": {
+    "en": "Mark favorites and add your own tags. They live in the app and never change your files.",
+    "es": "Marca favoritos y añade tus propias etiquetas. Viven en la app y nunca modifican tus archivos."
+   }
+  },
+  {
+   "icon": "globe",
+   "title": {
+    "en": "Large view",
+    "es": "Vista grande"
+   },
+   "text": {
+    "en": "Step through images with the arrow keys. Show in Explorer, copy the path or open with your default app.",
+    "es": "Recorre las imágenes con las flechas. Muestra en el Explorador, copia la ruta o abre con tu app por defecto."
+   }
+  },
+  {
+   "icon": "keyboard",
+   "title": {
+    "en": "Keyboard shortcuts",
+    "es": "Atajos de teclado"
+   },
+   "text": {
+    "en": "Ctrl+F searches, Esc goes back, Left and Right move between images, F toggles favorite.",
+    "es": "Ctrl+F busca, Esc vuelve, Izquierda y Derecha cambian de imagen, F marca favorito."
+   }
+  },
+  {
+   "icon": "lock",
+   "title": {
+    "en": "Private by design",
+    "es": "Privada por diseño"
+   },
+   "text": {
+    "en": "No account, no cloud and no telemetry. The library is a small file in your user folder.",
+    "es": "Sin cuenta, sin nube y sin telemetría. La biblioteca es un archivo pequeño en tu carpeta de usuario."
+   }
+  },
+  {
+   "icon": "theme",
+   "title": {
+    "en": "English and Spanish",
+    "es": "Español e inglés"
+   },
+   "text": {
+    "en": "Switch language any time. Light and dark themes.",
+    "es": "Cambia de idioma cuando quieras. Tema claro y oscuro."
+   }
+  }
+ ],
+ "showcase_title": {
+  "en": "Browse thousands of files without friction.",
+  "es": "Explora miles de archivos sin fricción."
+ },
+ "showcase": [
+  {
+   "screen": "cuadricula",
+   "kicker": {
+    "en": "Library",
+    "es": "Biblioteca"
+   },
+   "title": {
+    "en": "Everything in one grid",
+    "es": "Todo en una cuadrícula"
+   },
+   "text": {
+    "en": "Images show a thumbnail; videos and other files show a type icon. The sidebar lists types, tags and your folders.",
+    "es": "Las imágenes muestran miniatura; los vídeos y otros archivos, un icono de tipo. La barra lateral lista tipos, etiquetas y tus carpetas."
+   },
+   "points": [
+    {
+     "en": "Counts for every type and tag",
+     "es": "Recuento por tipo y etiqueta"
+    },
+    {
+     "en": "Favorites marked with a heart",
+     "es": "Favoritos marcados con un corazón"
+    },
+    {
+     "en": "Rescan when files change",
+     "es": "Reescanea cuando cambien los archivos"
+    }
+   ]
+  },
+  {
+   "screen": "filtro",
+   "kicker": {
+    "en": "Filters",
+    "es": "Filtros"
+   },
+   "title": {
+    "en": "Narrow it down in a click",
+    "es": "Redúcela con un clic"
+   },
+   "text": {
+    "en": "Combine a type, a tag and a search. One button clears them all.",
+    "es": "Combina un tipo, una etiqueta y una búsqueda. Un botón los quita todos."
+   },
+   "points": [
+    {
+     "en": "Search by name with Ctrl+F",
+     "es": "Busca por nombre con Ctrl+F"
+    },
+    {
+     "en": "Sort by newest, name or size",
+     "es": "Ordena por reciente, nombre o tamaño"
+    }
+   ]
+  },
+  {
+   "screen": "detalle",
+   "kicker": {
+    "en": "Detail",
+    "es": "Detalle"
+   },
+   "title": {
+    "en": "Look closely, then act",
+    "es": "Mira de cerca y actúa"
+   },
+   "text": {
+    "en": "The large view shows size, date and path, and lets you tag the file or jump to it in Explorer.",
+    "es": "La vista grande muestra tamaño, fecha y ruta, y te deja etiquetar el archivo o saltar a él en el Explorador."
+   },
+   "points": [
+    {
+     "en": "Previous and next with the arrow keys",
+     "es": "Anterior y siguiente con las flechas"
+    },
+    {
+     "en": "Copy the path or open with the default app",
+     "es": "Copia la ruta o abre con la app por defecto"
+    }
+   ]
+  }
+ ],
+ "how": {
+  "title": {
+   "en": "Up and running in three steps.",
+   "es": "En marcha en tres pasos."
+  },
+  "steps": [
+   {
+    "title": {
+     "en": "Download",
+     "es": "Descarga"
+    },
+    "text": {
+     "en": "Get the zip from the latest release on GitHub.",
+     "es": "Baja el zip de la última versión en GitHub."
+    }
+   },
+   {
+    "title": {
+     "en": "Unzip and run",
+     "es": "Descomprime y abre"
+    },
+    "text": {
+     "en": "No installer. Open azogue.exe.",
+     "es": "Sin instalador. Abre azogue.exe."
+    }
+   },
+   {
+    "title": {
+     "en": "Add your files",
+     "es": "Añade tus archivos"
+    },
+    "text": {
+     "en": "Drop them on the window, or use the add button.",
+     "es": "Suéltalos en la ventana o usa el botón de añadir."
+    }
+   }
+  ]
+ },
+ "why": {
+  "intro": {
+   "en": "To manage visual files people use a desktop viewer, a paid asset manager or a creative suite browser. Here is how they compare.",
+   "es": "Para gestionar archivos visuales se usa un visor de escritorio, un gestor de recursos de pago o el navegador de una suite creativa. Así se comparan."
+  },
+  "columns": [
+   {
+    "en": "XnView MP",
+    "es": "XnView MP"
+   },
+   {
+    "en": "Eagle",
+    "es": "Eagle"
+   },
+   {
+    "en": "Adobe Bridge",
+    "es": "Adobe Bridge"
+   }
+  ],
+  "rows": [
+   {
+    "feature": {
+     "en": "Free",
+     "es": "Gratis"
+    },
+    "values": [
+     true,
+     {
+      "state": "partial",
+      "text": {
+       "en": "Free for private, educational and non-profit use; companies need a license",
+       "es": "Gratis para uso privado, educativo y sin ánimo de lucro; las empresas necesitan licencia"
+      }
+     },
+     {
+      "state": false,
+      "text": {
+       "en": "One-time purchase after a 30-day trial",
+       "es": "Compra única tras 30 días de prueba"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Free, but needs an Adobe ID",
+       "es": "Gratis, pero pide un Adobe ID"
+      }
+     }
+    ],
+    "source": {
+     "label": "XnView",
+     "url": "https://www.xnview.com/en/image-viewer/"
+    }
+   },
+   {
+    "feature": {
+     "en": "Needs no account or sign-in",
+     "es": "No pide cuenta ni inicio de sesión"
+    },
+    "values": [
+     true,
+     {
+      "state": "partial",
+      "text": {
+       "en": "Not stated for the free download",
+       "es": "No lo indica la descarga gratuita"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Activates with a license key",
+       "es": "Se activa con una clave de licencia"
+      }
+     },
+     {
+      "state": false,
+      "text": {
+       "en": "Adobe ID required, validated periodically",
+       "es": "Adobe ID obligatorio, validado cada cierto tiempo"
+      }
+     }
+    ],
+    "source": {
+     "label": "Adobe Bridge help",
+     "url": "https://helpx.adobe.com/bridge/get-started.html"
+    }
+   },
+   {
+    "feature": {
+     "en": "Open source",
+     "es": "Código abierto"
+    },
+    "values": [
+     true,
+     false,
+     false,
+     false
+    ]
+   },
+   {
+    "feature": {
+     "en": "Video frame previews",
+     "es": "Miniaturas de fotogramas de vídeo"
+    },
+    "values": [
+     {
+      "state": false,
+      "text": {
+       "en": "No: shows a type icon",
+       "es": "No: muestra un icono de tipo"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Varies by product",
+       "es": "Depende del producto"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Varies by product",
+       "es": "Depende del producto"
+      }
+     },
+     {
+      "state": "partial",
+      "text": {
+       "en": "Varies by product",
+       "es": "Depende del producto"
+      }
+     }
+    ]
+   }
+  ],
+  "note": {
+   "en": "Comparison with the sources linked where they exist; products change, so check the live pages. Eagle's one-time purchase and trial are stated on eagle.cool/store. Azogue shows an icon for videos and non-image files.",
+   "es": "Comparación con las fuentes enlazadas cuando existen; los productos cambian, así que revisa las páginas actuales. La compra única y la prueba de Eagle figuran en eagle.cool/store. Azogue muestra un icono para vídeos y archivos que no son imagen."
+  }
+ },
+ "privacy": {
+  "title": {
+   "en": "Your library never leaves your computer.",
+   "es": "Tu biblioteca no sale de tu equipo."
+  },
+  "text": {
+   "en": "Azogue does not connect to the internet. It reads your folders and keeps favorites and tags in a small local file.",
+   "es": "Azogue no se conecta a internet. Lee tus carpetas y guarda favoritos y etiquetas en un archivo local pequeño."
+  },
+  "points": [
+   {
+    "icon": "lock",
+    "title": {
+     "en": "One local file",
+     "es": "Un archivo local"
+    },
+    "text": {
+     "en": "Folders, favorites, tags and settings are saved in %APPDATA%\\vitrina\\datos.json.",
+     "es": "Carpetas, favoritos, etiquetas y ajustes se guardan en %APPDATA%\\vitrina\\datos.json."
+    }
+   },
+   {
+    "icon": "folder",
+    "title": {
+     "en": "Thumbnail cache",
+     "es": "Caché de miniaturas"
+    },
+    "text": {
+     "en": "Thumbnails are cached in %APPDATA%\\vitrina\\miniaturas\\. It is safe to delete.",
+     "es": "Las miniaturas se guardan en %APPDATA%\\vitrina\\miniaturas\\. Se puede borrar sin riesgo."
+    }
+   },
+   {
+    "icon": "code",
+    "title": {
+     "en": "Open source",
+     "es": "Código abierto"
+    },
+    "text": {
+     "en": "MIT license. Read the code on GitHub or build it yourself with Rust.",
+     "es": "Licencia MIT. Lee el código en GitHub o compílalo tú con Rust."
+    }
+   }
+  ]
+ },
+ "requirements": {
+  "title": {
+   "en": "Light on requirements.",
+   "es": "Pide muy poco."
+  },
+  "text": {
+   "en": "A single executable, no runtime to install.",
+   "es": "Un solo ejecutable, sin nada más que instalar."
+  },
+  "items": [
+   {
+    "label": {
+     "en": "System",
+     "es": "Sistema"
+    },
+    "text": {
+     "en": "Windows 10 or 11, 64-bit",
+     "es": "Windows 10 u 11, 64 bits"
+    }
+   },
+   {
+    "label": {
+     "en": "Install",
+     "es": "Instalación"
+    },
+    "text": {
+     "en": "None: unzip and run azogue.exe",
+     "es": "Ninguna: descomprime y abre azogue.exe"
+    }
+   },
+   {
+    "label": {
+     "en": "Window",
+     "es": "Ventana"
+    },
+    "text": {
+     "en": "Resizable window",
+     "es": "Ventana redimensionable"
+    }
+   },
+   {
+    "label": {
+     "en": "From source",
+     "es": "Desde el código"
+    },
+    "text": {
+     "en": "Rust stable and cargo build --release",
+     "es": "Rust estable y cargo build --release"
+    }
+   }
+  ]
+ },
+ "faq": [
+  {
+   "q": {
+    "en": "Does it move or change my files?",
+    "es": "¿Mueve o cambia mis archivos?"
+   },
+   "a": {
+    "en": "No. Azogue only reads your folders. Tags and favorites are stored in the app, and removing a folder only removes it from the library.",
+    "es": "No. Azogue solo lee tus carpetas. Las etiquetas y favoritos se guardan en la app, y quitar una carpeta solo la quita de la biblioteca."
+   }
+  },
+  {
+   "q": {
+    "en": "Which image formats can it preview?",
+    "es": "¿Qué formatos de imagen puede previsualizar?"
+   },
+   "a": {
+    "en": "JPG, PNG, WEBP, GIF, BMP, ICO and TIFF. AVIF, HEIC and SVG previews are not supported.",
+    "es": "JPG, PNG, WEBP, GIF, BMP, ICO y TIFF. No se previsualizan AVIF, HEIC ni SVG."
+   }
+  },
+  {
+   "q": {
+    "en": "Does it show video thumbnails?",
+    "es": "¿Muestra miniaturas de vídeo?"
+   },
+   "a": {
+    "en": "No. Videos and other files show a type icon, because extracting frames needs a native video library.",
+    "es": "No. Los vídeos y otros archivos muestran un icono de tipo, porque extraer fotogramas requiere una biblioteca de vídeo nativa."
+   }
+  },
+  {
+   "q": {
+    "en": "Is it fast with thousands of files?",
+    "es": "¿Va rápida con miles de archivos?"
+   },
+   "a": {
+    "en": "Thumbnails are generated only for what is on screen, on background threads, and cached on disk.",
+    "es": "Las miniaturas se generan solo para lo que se ve, en hilos de segundo plano, y se guardan en disco."
+   }
+  },
+  {
+   "q": {
+    "en": "Is it really free?",
+    "es": "¿Es gratis de verdad?"
+   },
+   "a": {
+    "en": "Yes. It is open source under the MIT license, with no ads, no account and no paid tier.",
+    "es": "Sí. Es de código abierto con licencia MIT, sin anuncios, sin cuenta y sin plan de pago."
+   }
+  },
+  {
+   "q": {
+    "en": "Windows warns about an unknown publisher. Is that normal?",
+    "es": "Windows avisa de un editor desconocido. ¿Es normal?"
+   },
+   "a": {
+    "en": "The executable is not code-signed, so SmartScreen may show a warning. The source is public, and you can build the same program yourself with cargo.",
+    "es": "El ejecutable no está firmado, así que SmartScreen puede mostrar un aviso. El código es público y puedes compilar el mismo programa tú mismo con cargo."
+   }
+  },
+  {
+   "q": {
+    "en": "Does it run on macOS or Linux?",
+    "es": "¿Funciona en macOS o Linux?"
+   },
+   "a": {
+    "en": "Releases are built for Windows only. The code is cross-platform Rust, but other systems are untested.",
+    "es": "Las versiones se compilan solo para Windows. El código es Rust multiplataforma, pero otros sistemas no se han probado."
+   }
+  }
+ ],
+ "cta": {
+  "title": {
+   "en": "Everything gathered, ready to go.",
+   "es": "Todo junto y listo para salir."
+  },
+  "text": {
+   "en": "Download the zip, add a folder and start browsing.",
+   "es": "Descarga el zip, añade una carpeta y empieza a explorar."
+  }
+ },
+ "links": {
+  "repo": "https://github.com/eyverode/azogue",
+  "readme": "https://github.com/eyverode/azogue#readme",
+  "readme_es": "https://github.com/eyverode/azogue/blob/main/README-ES.md",
+  "releases": "https://github.com/eyverode/azogue/releases",
+  "license": "https://github.com/eyverode/azogue/blob/main/LICENSE"
+ }
+}
