@@ -73,9 +73,9 @@ Azogue — старинное испанское название ртути: с
 
 ## Демо
 
-https://github.com/user-attachments/assets/6a328231-e133-4049-9107-1c25c046f9c5
+https://github.com/user-attachments/assets/d56acb48-e64b-45e8-868b-792f00a52f0d
 
-<sub>24 секунды, с музыкой и без голоса. Видео начинается без звука: включите его.</sub>
+<sub>24 секунды, на английском. Видео начинается без звука: включите его. С субтитрами на девяти языках — на [сайте](https://eyver.top/azogue/).</sub>
 
 ## Скриншоты
 
@@ -143,7 +143,7 @@ cargo build --release
 - Фотографии на скриншотах, в фильме и на сайте, все CC0, с Wikimedia Commons: Chris Leipelt, Omair Khan, Mark Asthoff, Stas Kulesh, Leonard von Bibra, Sander van Dijk, Felix Russell-Saw, Logan Troxell, Lisa Ung, Marc Liu, Mike Petrucci, Hugo Alfredo Aguilar Jr, Willie Fineberg, Adam DeHaven, Hayden Hunt, Volkan Olmez, Matthew Landers, Breather, My Life Through A Lens.
 - Шрифт: [Geologica](https://fonts.google.com/specimen/Geologica), лицензия SIL Open Font License.
 - Окно и форматы изображений: [egui](https://github.com/emilk/egui) и [image](https://github.com/image-rs/image).
-- Музыка фильма: “Mesmerizing Galaxy”, [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), сокращена и сведена со звуковыми эффектами.
+- Музыка фильма: “Mesmerizing Galaxy”, [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), сокращена и сведена с голосом и эффектами. Закадровый голос создан в ElevenLabs.
 
 ## Star History
 

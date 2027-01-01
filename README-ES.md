@@ -73,9 +73,9 @@ Azogue es el nombre antiguo del mercurio: si dos gotas se tocan, son una. Tus im
 
 ## Demo
 
-https://github.com/user-attachments/assets/6a328231-e133-4049-9107-1c25c046f9c5
+https://github.com/user-attachments/assets/d56acb48-e64b-45e8-868b-792f00a52f0d
 
-<sub>24 segundos, con música y sin voz. Empieza sin sonido: actívalo.</sub>
+<sub>24 segundos, en inglés. Empieza sin sonido: actívalo. Con subtítulos en nueve idiomas, en [la web](https://eyver.top/azogue/).</sub>
 
 ## Capturas
 
@@ -143,7 +143,7 @@ Se agradecen fallos, ideas, arreglos y traducciones: empieza por [CONTRIBUTING.m
 - Fotos de las capturas, la película y la web, todas CC0, de Wikimedia Commons: Chris Leipelt, Omair Khan, Mark Asthoff, Stas Kulesh, Leonard von Bibra, Sander van Dijk, Felix Russell-Saw, Logan Troxell, Lisa Ung, Marc Liu, Mike Petrucci, Hugo Alfredo Aguilar Jr, Willie Fineberg, Adam DeHaven, Hayden Hunt, Volkan Olmez, Matthew Landers, Breather, My Life Through A Lens.
 - Letra: [Geologica](https://fonts.google.com/specimen/Geologica), con licencia SIL Open Font License.
 - Ventana y formatos de imagen: [egui](https://github.com/emilk/egui) e [image](https://github.com/image-rs/image).
-- Música de la película: «Mesmerizing Galaxy», de [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada y mezclada con efectos.
+- Música de la película: «Mesmerizing Galaxy», de [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada y mezclada con voz y efectos. Narración hecha con ElevenLabs.
 
 ## Star History
 

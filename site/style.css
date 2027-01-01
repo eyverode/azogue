@@ -167,3 +167,4 @@ footer summary { min-height: 44px; display: flex; align-items: center; cursor: p
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition-duration: .01ms !important; scroll-behavior: auto !important; } }
 @media (prefers-reduced-transparency: reduce) { .bar { backdrop-filter: none !important; } .bar::before { background: #e9edf2; } .bar.dim::before { background: #23262d; } }
 @media (forced-colors: active) { .tile[aria-pressed="true"] { outline: 4px solid Highlight; outline-offset: -4px; } .kinds :checked + span { outline: 3px solid Highlight; } }
+.film { padding: clamp(80px, 9vw, 144px) var(--p); } .film h2 { margin-bottom: clamp(28px, 4vw, 60px); } .film video { display: block; width: 100%; height: auto; aspect-ratio: 16/9; border-radius: clamp(14px, 1.8vw, 30px); background: #101114; }

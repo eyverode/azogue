@@ -73,9 +73,9 @@ Azogue는 수은을 뜻하는 옛 스페인어입니다. 두 방울이 닿으면
 
 ## 데모
 
-https://github.com/user-attachments/assets/6a328231-e133-4049-9107-1c25c046f9c5
+https://github.com/user-attachments/assets/d56acb48-e64b-45e8-868b-792f00a52f0d
 
-<sub>24초, 음악만 있고 내레이션은 없습니다. 처음에는 음소거 상태이니 소리를 켜세요.</sub>
+<sub>24초, 영어 음성. 처음에는 음소거 상태이니 소리를 켜세요. 9개 언어 자막은 [웹사이트](https://eyver.top/azogue/)에서 볼 수 있습니다.</sub>
 
 ## 스크린샷
 
@@ -143,7 +143,7 @@ cargo build --release
 - 스크린샷, 영상, 웹사이트의 사진은 모두 CC0이며 Wikimedia Commons에서 가져왔습니다: Chris Leipelt, Omair Khan, Mark Asthoff, Stas Kulesh, Leonard von Bibra, Sander van Dijk, Felix Russell-Saw, Logan Troxell, Lisa Ung, Marc Liu, Mike Petrucci, Hugo Alfredo Aguilar Jr, Willie Fineberg, Adam DeHaven, Hayden Hunt, Volkan Olmez, Matthew Landers, Breather, My Life Through A Lens.
 - 글꼴: [Geologica](https://fonts.google.com/specimen/Geologica), SIL Open Font License.
 - 창과 이미지 형식: [egui](https://github.com/emilk/egui), [image](https://github.com/image-rs/image).
-- 영상 음악: [Kevin MacLeod](https://incompetech.com/music/royalty-free/)의 “Mesmerizing Galaxy”, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 길이를 줄이고 효과음과 섞었습니다.
+- 영상 음악: [Kevin MacLeod](https://incompetech.com/music/royalty-free/)의 “Mesmerizing Galaxy”, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 길이를 줄이고 음성 및 효과음과 섞었습니다. 내레이션은 ElevenLabs로 만들었습니다.
 
 ## Star History
 

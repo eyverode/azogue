@@ -1,5 +1,5 @@
 {
-  "version": "2.1.0",
+  "version": "2.1.1",
   "size": { "en": "4.5 MB", "es": "4,5 MB" },
   "measured": {
     "en": "It found 40,000 files in 2.5 seconds and searches all their names in 4 milliseconds. Medians of 7 and 15 runs on a laptop with a 1 GHz Core i5. Thumbnails come afterwards, as you scroll.",

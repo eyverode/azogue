@@ -73,9 +73,9 @@ Azogue はスペイン語で水銀を指す古い言葉です。二つのしず�
 
 ## デモ
 
-https://github.com/user-attachments/assets/6a328231-e133-4049-9107-1c25c046f9c5
+https://github.com/user-attachments/assets/d56acb48-e64b-45e8-868b-792f00a52f0d
 
-<sub>24秒、音楽のみでナレーションはありません。最初は消音なので、音を出してご覧ください。</sub>
+<sub>24秒、英語音声。最初は消音なので、音を出してご覧ください。9言語の字幕付きは[ウェブサイト](https://eyver.top/azogue/)で見られます。</sub>
 
 ## スクリーンショット
 
@@ -143,7 +143,7 @@ cargo build --release
 - スクリーンショット、映像、ウェブサイトの写真はすべて CC0、Wikimedia Commons より：Chris Leipelt, Omair Khan, Mark Asthoff, Stas Kulesh, Leonard von Bibra, Sander van Dijk, Felix Russell-Saw, Logan Troxell, Lisa Ung, Marc Liu, Mike Petrucci, Hugo Alfredo Aguilar Jr, Willie Fineberg, Adam DeHaven, Hayden Hunt, Volkan Olmez, Matthew Landers, Breather, My Life Through A Lens。
 - フォント：[Geologica](https://fonts.google.com/specimen/Geologica)（SIL Open Font License）。
 - ウィンドウと画像形式：[egui](https://github.com/emilk/egui) と [image](https://github.com/image-rs/image)。
-- 映像の音楽：[Kevin MacLeod](https://incompetech.com/music/royalty-free/) の「Mesmerizing Galaxy」、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。短く編集し、効果音を重ねました。
+- 映像の音楽：[Kevin MacLeod](https://incompetech.com/music/royalty-free/) の「Mesmerizing Galaxy」、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。短く編集し、声と効果音を重ねました。ナレーションは ElevenLabs で作成しました。
 
 ## Star History
 

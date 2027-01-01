@@ -1,0 +1,108 @@
+{
+ "titulo": "Azogue, English voice-over",
+ "voz": {
+  "modo": "off",
+  "confirmado": "English voice only (2026-12-31)",
+  "idioma": "en",
+  "modelo": "eleven_v4",
+  "formato": "mp3_44100_128",
+  "ajustes": {
+   "stability": 0.45,
+   "similarity": 0.75
+  }
+ },
+ "pronuncia": {},
+ "reparto": {
+  "V": {
+   "voice_id": "qSeXEcewz7tA0Q0qk9fH",
+   "origen": "biblioteca",
+   "caracter": "close, caring"
+  }
+ },
+ "escenas": [
+  {
+   "id": "e1",
+   "t": [
+    0.5,
+    4.5
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Your photos live in too many folders.",
+     "direccion": "low, close, knowing"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "t": [
+    4.7,
+    9.3
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Azogue gathers every folder into one single grid.",
+     "direccion": "clear, relieved"
+    }
+   ]
+  },
+  {
+   "id": "e3",
+   "t": [
+    9.6,
+    13.5
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Pick the ones you need, and convert them all at once.",
+     "direccion": "natural, assured"
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "t": [
+    14.0,
+    17.2
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Six new files, and your originals stay untouched.",
+     "direccion": "calm, reassuring"
+    }
+   ]
+  },
+  {
+   "id": "e5",
+   "t": [
+    17.6,
+    19.7
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Nothing ever leaves your PC.",
+     "direccion": "quiet confidence"
+    }
+   ]
+  },
+  {
+   "id": "e6",
+   "t": [
+    20.1,
+    23.4
+   ],
+   "lineas": [
+    {
+     "quien": "V",
+     "texto": "Azogue. Gathered and ready.",
+     "direccion": "warm, smiling"
+    }
+   ]
+  }
+ ]
+}

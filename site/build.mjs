@@ -18,6 +18,7 @@ const T = {
     own: 'Drop yours here,<br>or choose them', ownA: 'Choose your own pictures', none: 'Pick a photo', one: '$ picked', many: '$ picked', going: '$ of $', make: 'Convert', clear: 'Unpick all', kinds: 'Format',
     new: '$ new. Your originals, untouched.', newone: '1 new. Your original, untouched.', someFail: '$ new. $ couldn’t be read and stay picked.', bad: 'Those files aren’t pictures this browser can open.', save: 'Save $',
     cN: 'The app does this with whole folders. It also writes TIFF, BMP, GIF and ICO, resizes, and saves wherever you tell it. One difference: the WEBP this page makes gives up a little detail to weigh less, and the app’s keeps every pixel.',
+    mH: 'Watch them gather.', mA: 'Film: photos scattered across many folders gather in one grid and come out converted',
     aH: 'The whole app is one window.', views: [['Library', 'All your folders in one grid, subfolders included. Types and tags on the left, each with its count.'], ['Convert', 'What you pick drops into the orange tray. Choose a format there, or open the rest of the options.'], ['Large view', 'Arrow keys for the next one, F for a favorite, and a button that shows the file in Explorer.'], ['Search', 'Ctrl+F and part of the name. It combines with a type, a tag or your favorites.']],
     shotA: 'Azogue window: ',
     kH: 'Your originals never change.', files: [['cliffs.jpg', 'Yours. Azogue doesn’t move it, rename it or write to it.'], ['cliffs.webp', 'The new one, saved next to it.'], ['cliffs (1).webp', 'You converted it again. The first one is still there.']],
@@ -41,6 +42,7 @@ const T = {
     own: 'Suelta aquí las tuyas<br>o elígelas', ownA: 'Elegir tus propias imágenes', none: 'Elige una foto', one: '$ elegida', many: '$ elegidas', going: '$ de $', make: 'Convertir', clear: 'Quitar la selección', kinds: 'Formato',
     new: '$ nuevas. Tus originales, intactos.', newone: '1 nueva. Tu original, intacto.', someFail: '$ nuevas. $ no se pudieron leer y siguen elegidas.', bad: 'Esos archivos no son imágenes que este navegador pueda abrir.', save: 'Guardar $',
     cN: 'La app hace esto con carpetas enteras. También guarda en TIFF, BMP, GIF e ICO, cambia el tamaño y deja el resultado donde le digas. Una diferencia: el WEBP de esta página pierde algo de detalle para pesar menos y el de la app conserva cada píxel.',
+    mH: 'Mira cómo se juntan.', mA: 'Video en inglés con subtítulos: fotos repartidas en muchas carpetas se juntan en una cuadrícula y salen convertidas',
     aH: 'Toda la app es una ventana.', views: [['Biblioteca', 'Todas tus carpetas en una cuadrícula, subcarpetas incluidas. A la izquierda, tipos y etiquetas con su cuenta.'], ['Convertir', 'Lo que eliges cae en la barra naranja. Escoge ahí el formato o abre las demás opciones.'], ['Vista grande', 'Flechas para pasar a la siguiente, F para favorita y un botón que enseña el archivo en el Explorador.'], ['Buscar', 'Ctrl+F y un trozo del nombre. Se combina con un tipo, una etiqueta o tus favoritas.']],
     shotA: 'Ventana de Azogue: ',
     kH: 'Tus originales no cambian nunca.', files: [['cliffs.jpg', 'La tuya. Azogue no la mueve, no le cambia el nombre y no escribe en ella.'], ['cliffs.webp', 'La nueva, guardada a su lado.'], ['cliffs (1).webp', 'La convertiste otra vez. La primera sigue ahí.']],
@@ -55,10 +57,11 @@ const T = {
     lost: 'Esta gota se escapó.', back: 'Volver a Azogue',
   },
 };
+const TRACKS = { en: 'English', zh: '简体中文', de: 'Deutsch', es: 'Español', fr: 'Français', ja: '日本語', ko: '한국어', pt: 'Português', ru: 'Русский' };
 const FACTS = JSON.parse(readFileSync(at('site/facts.json'), 'utf8'));
 const NAME = readFileSync(at('site/name.svg'), 'utf8').trim().replace('<svg ', '<svg role="img" aria-label="Azogue" ').replaceAll('#101114', 'currentColor');
 const FLAT = '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="39" cy="59" r="35"/><circle cx="81.7" cy="23.3" r="14"/><path d="M73.77 62.97Q71.64 38.28 80.8 37.27L67.79 21.71Q65.17 30.55 41.25 24.07Z"/></svg>';
-const ROUTES = ['convert', 'app', 'originals', 'limits', 'download'], SHOTS = ['cuadricula', 'convertir', 'detalle', 'filtro'], FILES = ['library', 'convert', 'large', 'search'];
+const ROUTES = ['film', 'convert', 'app', 'originals', 'limits', 'download'], SHOTS = ['cuadricula', 'convertir', 'detalle', 'filtro'], FILES = ['library', 'convert', 'large', 'search'];
 const esc = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
 function page(lang) {
@@ -70,7 +73,7 @@ function page(lang) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; media-src 'self'; connect-src 'self' blob:; base-uri 'none'; form-action 'none'">
 <title>Azogue</title>
 <meta name="description" content="${esc(t.desc)}">
 <meta name="theme-color" content="#ff7a1a">
@@ -78,7 +81,7 @@ function page(lang) {
 <link rel="canonical" href="${url}"><link rel="alternate" hreflang="en" href="${SITE}"><link rel="alternate" hreflang="es" href="${SITE}es/"><link rel="alternate" hreflang="x-default" href="${SITE}">
 <link rel="icon" href="${up}img/icon-64.png"><link rel="apple-touch-icon" href="${up}img/apple-touch-icon.png">
 <link rel="preload" href="${up}fonts/Geologica.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="${up}img/drops.webp" as="image">
-<link rel="stylesheet" href="${up}style.css"><script type="module" src="${up}page.js"></script>
+<link rel="stylesheet" href="${up}style.css"><script type="module" src="${up}page.js"></script><script src="${up}autoplay.js" data-acento="#ff7a1a" data-icono="#ffffff" data-fondo="#101114" defer></script>
 </head>
 <body style="--h1:${t.size[0]};--h1m:${t.size[1]}">
 <a class="skip" href="#content">${t.skip}</a>
@@ -101,6 +104,8 @@ ${Object.entries(t.nav).map(([r, n]) => `<a href="${r}" data-go="${r}">${n}</a>`
 <div class="tray"><button type="button" class="clear" aria-label="${t.clear}">×</button><svg aria-hidden="true"><path class="sum"/></svg><span class="picked" role="status"></span>
 <fieldset class="kinds"><legend class="hide">${t.kinds}</legend>${['JPG', 'PNG', 'WEBP', 'PDF'].map(k => `<label><input class="hide" type="radio" name="format" value="${k}"${k === 'WEBP' ? ' checked' : ''}><span>${k}</span></label>`).join('')}</fieldset><button type="button" class="make">${t.make}</button></div>
 <div class="after"><p id="news" role="status" hidden></p><ol class="fresh" hidden></ol><p class="say">${t.cN}</p></div></div></section>
+
+<section class="film" data-route="film"><h2>${t.mH}</h2><video data-sonido controls muted playsinline preload="none" width="1280" height="720" poster="${up}img/film.webp" src="${up}film-en.mp4" aria-label="${t.mA}">${Object.entries(TRACKS).map(([k, n]) => `<track kind="subtitles" srclang="${k}" label="${n}" src="${up}film-en.${k}.vtt">`).join('')}</video></section>
 
 <section class="window" data-route="app"><h2>${t.aH}</h2>
 <div class="views" role="tablist" aria-orientation="vertical" aria-label="${t.aH}"><svg aria-hidden="true"><path/></svg>${t.views.map(([n, p], i) => `<button type="button" role="tab" id="view-${i}" aria-controls="shots" aria-selected="${!i}" tabindex="${i ? -1 : 0}"><b>${n}</b><span>${p}</span></button>`).join('')}</div>
@@ -141,5 +146,5 @@ writeFileSync(at('docs/404.html'), `<!doctype html>
 <body><section class="last" style="min-height:100svh;display:grid;place-content:center start"><h1 style="font-size:clamp(48px,9vw,140px)">${T.en.lost}</h1><p class="big">${T.es.lost}</p><a class="pill ink" href="/azogue/" style="justify-self:start">${T.en.back}</a></section></body>
 </html>
 `);
-for (const f of ['style.css', 'page.js', 'mercury.js', 'glass.js', 'sound.js', 'drops.js', 'convert.js']) copyFileSync(at('site/' + f), at('docs/' + f));
+for (const f of ['style.css', 'page.js', 'mercury.js', 'glass.js', 'sound.js', 'autoplay.js', 'drops.js', 'convert.js']) copyFileSync(at('site/' + f), at('docs/' + f));
 console.log('docs/ written');

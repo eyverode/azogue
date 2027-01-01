@@ -73,9 +73,9 @@ Azogue 是西班牙语里水银的旧称：两滴一碰，就成了一滴。你�
 
 ## 演示
 
-https://github.com/user-attachments/assets/6a328231-e133-4049-9107-1c25c046f9c5
+https://github.com/user-attachments/assets/d56acb48-e64b-45e8-868b-792f00a52f0d
 
-<sub>时长 24 秒，有音乐，无旁白。默认静音播放，请打开声音。</sub>
+<sub>时长 24 秒，英语配音。默认静音播放，请打开声音。[网站上](https://eyver.top/azogue/)有九种语言的字幕。</sub>
 
 ## 截图
 
@@ -143,7 +143,7 @@ cargo build --release
 - 截图、影片和网站中的照片均为 CC0，来自 Wikimedia Commons：Chris Leipelt, Omair Khan, Mark Asthoff, Stas Kulesh, Leonard von Bibra, Sander van Dijk, Felix Russell-Saw, Logan Troxell, Lisa Ung, Marc Liu, Mike Petrucci, Hugo Alfredo Aguilar Jr, Willie Fineberg, Adam DeHaven, Hayden Hunt, Volkan Olmez, Matthew Landers, Breather, My Life Through A Lens。
 - 字体：[Geologica](https://fonts.google.com/specimen/Geologica)，采用 SIL Open Font License。
 - 窗口与图片格式：[egui](https://github.com/emilk/egui) 和 [image](https://github.com/image-rs/image)。
-- 影片音乐：[Kevin MacLeod](https://incompetech.com/music/royalty-free/) 的 “Mesmerizing Galaxy”，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，经过剪短并与音效混合。
+- 影片音乐：[Kevin MacLeod](https://incompetech.com/music/royalty-free/) 的 “Mesmerizing Galaxy”，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，经过剪短并与旁白和音效混合。旁白由 ElevenLabs 制作。
 
 ## Star History
 

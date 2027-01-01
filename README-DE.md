@@ -73,9 +73,9 @@ Azogue ist ein altes spanisches Wort für Quecksilber: Berühren sich zwei Tropf
 
 ## Demo
 
-https://github.com/user-attachments/assets/6a328231-e133-4049-9107-1c25c046f9c5
+https://github.com/user-attachments/assets/d56acb48-e64b-45e8-868b-792f00a52f0d
 
-<sub>24 Sekunden, mit Musik und ohne Sprecher. Startet stumm: Ton einschalten.</sub>
+<sub>24 Sekunden, auf Englisch. Startet stumm: Ton einschalten. Mit Untertiteln in neun Sprachen auf [der Website](https://eyver.top/azogue/).</sub>
 
 ## Screenshots
 
@@ -143,7 +143,7 @@ Fehlerberichte, Ideen, Korrekturen und Übersetzungen sind willkommen: Fang mit 
 - Fotos in den Screenshots, im Film und auf der Website, alle CC0, von Wikimedia Commons: Chris Leipelt, Omair Khan, Mark Asthoff, Stas Kulesh, Leonard von Bibra, Sander van Dijk, Felix Russell-Saw, Logan Troxell, Lisa Ung, Marc Liu, Mike Petrucci, Hugo Alfredo Aguilar Jr, Willie Fineberg, Adam DeHaven, Hayden Hunt, Volkan Olmez, Matthew Landers, Breather, My Life Through A Lens.
 - Schrift: [Geologica](https://fonts.google.com/specimen/Geologica), unter der SIL Open Font License.
 - Fenster und Bildformate: [egui](https://github.com/emilk/egui) und [image](https://github.com/image-rs/image).
-- Filmmusik: „Mesmerizing Galaxy“ von [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), gekürzt und mit Soundeffekten gemischt.
+- Filmmusik: „Mesmerizing Galaxy“ von [Kevin MacLeod](https://incompetech.com/music/royalty-free/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), gekürzt und mit Stimme und Effekten gemischt. Sprecherstimme mit ElevenLabs erzeugt.
 
 ## Star History
 
